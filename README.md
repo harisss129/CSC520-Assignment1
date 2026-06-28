@@ -3,7 +3,7 @@
 **Name:** Muhammad Haris Bin Mohd Rivaie
 **Student ID:** 2026112741
 **Course:** CSC520 - Principle of Operating System
-**Semester:** 2 2025/2026
+**Semester:** 3 2026
 
 ## About This Assignment
 This assignment covers basic Linux commands, system
